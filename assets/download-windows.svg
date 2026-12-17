@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="52" viewBox="0 0 248 52" role="img" aria-label="Windows용 다운로드">
+  <rect width="248" height="52" rx="12" fill="#1764DE"/>
+  <path transform="translate(-3)" d="M35 16v13m-6-5 6 6 6-6M26 30v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="32" text-anchor="middle" fill="white" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-weight="700" font-size="18">Windows용 다운로드</text>
+</svg>
