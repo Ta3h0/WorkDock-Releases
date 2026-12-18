@@ -1,6 +1,6 @@
-[![WorkDock Windows 64비트 설치 파일 다운로드](assets/download-windows.svg)](https://github.com/Ta3h0/WorkDock-Releases/releases/download/v0.2.10/WorkDock_Setup_0.2.10_x64.exe) &nbsp; [![WorkDock macOS용 다운로드 · Beta](assets/download-macos-beta.svg)](https://github.com/Ta3h0/WorkDock-Releases/releases/download/macos-v0.2.9-beta.1/WorkDock_0.2.9_beta.1_universal.dmg)
+[![WorkDock Windows 64비트 설치 파일 다운로드](assets/download-windows.svg)](https://github.com/Ta3h0/WorkDock-Releases/releases/download/v0.2.10/WorkDock_Setup_0.2.10_x64.exe) &nbsp; [![WorkDock macOS용 다운로드 · Beta](assets/download-macos-beta.svg)](https://github.com/Ta3h0/WorkDock-Releases/releases/download/macos-v0.2.10-beta.2/WorkDock_0.2.10_beta.2_universal.dmg)
 
-[Windows 10 · 11 (64비트)](https://github.com/Ta3h0/WorkDock-Releases/releases/latest) · [macOS 13.3 이상 · Beta 안내](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/macos-v0.2.9-beta.1) · [설치와 단축키](#설치와-단축키) · [최근 업데이트](#최근-업데이트)
+[Windows 10 · 11 (64비트)](https://github.com/Ta3h0/WorkDock-Releases/releases/latest) · [macOS 13.3 이상 · Beta 안내](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/macos-v0.2.10-beta.2) · [설치와 단축키](#설치와-단축키) · [최근 업데이트](#최근-업데이트)
 
 > **Mac 베타**는 Apple 공증을 받지 않아 처음 열 때 차단될 수 있습니다. [설치 전 확인 사항](#mac-베타-설치)을 읽어 주세요.
 
@@ -20,7 +20,7 @@
 | --- | --- |
 | **업무 시작** | 메일, 캘린더, 메신저를 실행 세트에 묶고 사이트마다 브라우저를 지정하세요. |
 | **회의 중 기록** | 최대 4개의 탭에 메모를 나눠 적고, 업무에 마감일과 우선순위, 고객사를 지정하세요. |
-| **자료 정리** | 클립보드 기록을 켜면 최근 텍스트와 이미지를 최대 10개까지 다시 복사할 수 있습니다. |
+| **자료 정리** | 반복해서 쓰는 문구나 이미지는 카드 왼쪽 아래 핀으로 고정하세요. 다음에 도크를 열어 카드를 누르면 바로 복사됩니다. |
 | **계정 전환** | 서비스별로 이름을 붙여 저장해 두고 아이디와 비밀번호를 각각 복사하세요. |
 | **일정 확인** | 마감일까지 남은 날과 직접 기록한 연차 잔여량을 한 화면에서 확인하세요. |
 
@@ -54,15 +54,15 @@ Apple Silicon과 Intel Mac에서 같은 파일을 사용합니다. DMG를 열고
 
 ## 최근 업데이트
 
-**[macOS 0.2.9 Beta 1](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/macos-v0.2.9-beta.1)** · 메뉴 막대, Safari를 포함한 브라우저 선택, 키체인 계정 저장을 지원하는 첫 Mac 베타입니다. Intel 실기기, 외장 모니터와 앱 간 복사는 추가 검증 중입니다.
+**[macOS 0.2.10 Beta 2](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/macos-v0.2.10-beta.2)** · 클립보드에서 고정한 항목을 암호화하고 키는 Mac 키체인에 보관합니다. Intel 실기기, 외장 모니터와 앱 간 복사는 추가 검증 중입니다.
 
 ### Windows
 
 | 버전 | 주요 변경 사항 |
 | --- | --- |
+| [v0.2.10](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.10) | 클립보드에서 텍스트와 이미지를 상단에 고정하고 재실행 후에도 유지 |
 | [v0.2.9](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.9) | 메모 굵게·취소선 추가, 도크 바깥에 손잡이 고정, 열기·접기 단축키를 `Ctrl + Space`로 변경 |
 | [v0.2.8](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.8) | 자동 높이에서 계정 전체 목록 표시, 그림자를 도크 바깥으로 이동 |
-| [v0.2.7](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.7) | 다른 창과 도크의 경계를 구분하기 위한 그림자 추가 |
 
 [전체 업데이트 기록 보기 →](https://github.com/Ta3h0/WorkDock-Releases/releases)
 
@@ -77,12 +77,16 @@ Apple Silicon과 Intel Mac에서 같은 파일을 사용합니다. DMG를 열고
 <details>
 <summary><strong>계정, 클립보드와 백업 범위</strong></summary>
 
-계정 정보는 Windows에서는 사용자별 DPAPI로 암호화하고, macOS에서는 키체인에 보관합니다. 클립보드 기록은 기본적으로 꺼져 있으며, 켜면 현재 실행 중인 앱의 메모리에 보관합니다. WorkDock에서 복사한 계정 정보는 자체 기록에서 제외하지만 시스템 클립보드를 읽는 다른 앱에는 노출될 수 있습니다.
+계정 정보는 Windows에서는 사용자별 DPAPI로 암호화하고, macOS에서는 키체인에 보관합니다. WorkDock에서 복사한 계정 정보는 자체 기록에서 제외하지만 시스템 클립보드를 읽는 다른 앱에는 노출될 수 있습니다.
 
-계정과 클립보드 기록은 일반 백업에 포함되지 않습니다. 서식이 포함된 메모 백업은 Windows v0.2.9 이상에서 복원하세요.
+클립보드 기록은 처음에 꺼져 있습니다. 켜면 최근 1~10개를 앱 메모리에 보관합니다. **직접 고정한 항목만** 이 기기에 암호화해 저장합니다. Windows는 사용자별 DPAPI를 사용하고 Mac은 키체인에 보관한 키로 AES-256-GCM 암호화를 적용합니다.
+
+고정 항목은 최근 기록과 별도로 최대 10개, 원본 합계 48MiB까지 보관합니다. 최근 기록을 지우거나 앱을 종료해도 고정 항목은 남습니다. 핀을 해제하면 저장본이 삭제되고, 기록이 켜져 있으면 최근 목록으로 돌아갑니다.
+
+계정과 클립보드 기록은 고정 항목을 포함해 일반 백업에서 제외됩니다. 서식이 포함된 메모 백업은 Windows v0.2.9 이상에서 복원하세요.
 
 </details>
 
 ---
 
-이 저장소는 **WorkDock 공식 배포처**입니다. Windows 정식 버전과 macOS 베타를 제공합니다. 위 화면에는 예시 데이터를 사용했습니다.
+이 저장소는 **WorkDock 공식 배포처**입니다. Windows 정식 버전과 macOS 베타를 제공합니다. 화면 예시는 v0.2.9 기준이며 예시 데이터를 사용했습니다. v0.2.10부터 클립보드 카드의 종류 표시 자리에 핀 버튼이 있습니다.
