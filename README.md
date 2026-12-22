@@ -60,9 +60,9 @@ Apple Silicon과 Intel Mac에서 같은 파일을 사용합니다. DMG를 열고
 
 | 버전 | 주요 변경 사항 |
 | --- | --- |
+| [v0.2.11](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.11) | 계정 위젯에서 드래그 또는 위아래 화살표로 저장된 계정 순서를 변경하고 재실행 후에도 유지 |
 | [v0.2.10](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.10) | 클립보드에서 텍스트와 이미지를 상단에 고정하고 재실행 후에도 유지 |
 | [v0.2.9](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.9) | 메모 굵게·취소선 추가, 도크 바깥에 손잡이 고정, 열기·접기 단축키를 `Ctrl + Space`로 변경 |
-| [v0.2.8](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.8) | 자동 높이에서 계정 전체 목록 표시, 그림자를 도크 바깥으로 이동 |
 
 [전체 업데이트 기록 보기 →](https://github.com/Ta3h0/WorkDock-Releases/releases)
 
