@@ -60,6 +60,7 @@ Apple Silicon과 Intel Mac에서 같은 파일을 사용합니다. DMG를 열고
 
 | 버전 | 주요 변경 사항 |
 | --- | --- |
+| [v0.2.12](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.12) | 월급일을 환경설정으로 이동, 일정 추가 후 관리 창 자동 닫기, 완료·오류 토스트와 설정 버튼 개선 |
 | [v0.2.11](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.11) | 계정 위젯에서 드래그 또는 위아래 화살표로 저장된 계정 순서를 변경하고 재실행 후에도 유지 |
 | [v0.2.10](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.10) | 클립보드에서 텍스트와 이미지를 상단에 고정하고 재실행 후에도 유지 |
 | [v0.2.9](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/v0.2.9) | 메모 굵게·취소선 추가, 도크 바깥에 손잡이 고정, 열기·접기 단축키를 `Ctrl + Space`로 변경 |
