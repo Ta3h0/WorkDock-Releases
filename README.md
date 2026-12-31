@@ -1,6 +1,6 @@
 [![WorkDock Windows 64비트 설치 파일 다운로드](assets/download-windows.svg)](https://github.com/Ta3h0/WorkDock-Releases/releases/download/v0.2.12/WorkDock_Setup_0.2.12_x64.exe) &nbsp; [![WorkDock macOS용 다운로드 · Beta](assets/download-macos-beta.svg)](https://github.com/Ta3h0/WorkDock-Releases/releases/download/macos-v0.2.10-beta.2/WorkDock_0.2.10_beta.2_universal.dmg)
 
-[Windows 10 · 11 (64비트)](https://github.com/Ta3h0/WorkDock-Releases/releases/latest) · [macOS 13.3 이상 · Beta 안내](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/macos-v0.2.10-beta.2) · [설치와 단축키](#설치와-단축키) · [최근 업데이트](#최근-업데이트)
+[Windows 10 · 11 (64비트)](https://github.com/Ta3h0/WorkDock-Releases/releases/latest) · [macOS 13.3 이상 · Beta 안내](https://github.com/Ta3h0/WorkDock-Releases/releases/tag/macos-v0.2.10-beta.2) · [**사용설명서 PDF**](WorkDock-Guide-KO.pdf) · [설치와 단축키](#설치와-단축키) · [최근 업데이트](#최근-업데이트)
 
 > **Mac 베타**는 Apple 공증을 받지 않아 처음 열 때 차단될 수 있습니다. [설치 전 확인 사항](#mac-베타-설치)을 읽어 주세요.
 
